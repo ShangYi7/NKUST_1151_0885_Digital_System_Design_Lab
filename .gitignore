@@ -14,7 +14,7 @@ transcript
 *.vcd
 *.wlf
 *.csd
-04_modelsim_post/*.sdo
+*.sdo
 
 # 編輯器與工具快取
 .dide/
