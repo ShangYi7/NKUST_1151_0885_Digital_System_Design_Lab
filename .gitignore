@@ -1,0 +1,21 @@
+# Quartus 編譯產物 (重新編譯就會產生)
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.bak
+
+# ModelSim / iverilog 產物
+work/
+transcript
+*.vvp
+*.vcd
+*.wlf
+*.csd
+04_modelsim_post/*.sdo
+
+# 編輯器與工具快取
+.dide/
+graft/

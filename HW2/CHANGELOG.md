@@ -1,0 +1,52 @@
+# Changelog
+
+## 更新日期: 2026-12-25
+### 更動項目
+- 新增 `LCD_CTRL`：4 狀態 FSM (read/calculate/write/finish)，64 筆影像存於暫存器，以 `index` 取 2x2 視窗處理 12 種指令。
+- ModelSim 前模擬 tb1~tb3 PASS；Quartus 編譯 0 錯誤；後模擬 (SDF) tb1~tb3 PASS。
+- `testfixture_post.v` 只把 `CYCLE` 由 10 改為 40ns：FPGA 腳位延遲比原題的 ASIC 大，記憶體又在負緣取樣，只剩半個週期可用。
+- **修改檔案**：
+  - `00_given/E_ICC2018_priliminary_univ_cell_based.pdf`
+  - `00_given/LCD_CTRL.v`
+  - `00_given/cmd1.dat`
+  - `00_given/cmd2.dat`
+  - `00_given/cmd3.dat`
+  - `00_given/image1.dat`
+  - `00_given/image2.dat`
+  - `00_given/image3.dat`
+  - `00_given/tb1_goal.dat`
+  - `00_given/tb2_goal.dat`
+  - `00_given/tb3_goal.dat`
+  - `00_given/testfixture.v`
+  - `00_given/範例練習_HW1~HW3(v20261203).pdf`
+  - `01_design/LCD_CTRL.v`
+  - `02_modelsim_pre/cmd1.dat`
+  - `02_modelsim_pre/cmd2.dat`
+  - `02_modelsim_pre/cmd3.dat`
+  - `02_modelsim_pre/image1.dat`
+  - `02_modelsim_pre/image2.dat`
+  - `02_modelsim_pre/image3.dat`
+  - `02_modelsim_pre/run_tb1.do`
+  - `02_modelsim_pre/run_tb2.do`
+  - `02_modelsim_pre/run_tb3.do`
+  - `02_modelsim_pre/tb1_goal.dat`
+  - `02_modelsim_pre/tb2_goal.dat`
+  - `02_modelsim_pre/tb3_goal.dat`
+  - `03_quartus/LCD_CTRL.qpf`
+  - `03_quartus/LCD_CTRL.qsf`
+  - `03_quartus/LCD_CTRL.sdc`
+  - `04_modelsim_post/cmd1.dat`
+  - `04_modelsim_post/cmd2.dat`
+  - `04_modelsim_post/cmd3.dat`
+  - `04_modelsim_post/image1.dat`
+  - `04_modelsim_post/image2.dat`
+  - `04_modelsim_post/image3.dat`
+  - `04_modelsim_post/run_post_tb1.do`
+  - `04_modelsim_post/run_post_tb2.do`
+  - `04_modelsim_post/run_post_tb3.do`
+  - `04_modelsim_post/tb1_goal.dat`
+  - `04_modelsim_post/tb2_goal.dat`
+  - `04_modelsim_post/tb3_goal.dat`
+  - `04_modelsim_post/testfixture_post.v`
+  - `05_submit/LCD_CTRL.v`
+  - `CHANGELOG.md`
